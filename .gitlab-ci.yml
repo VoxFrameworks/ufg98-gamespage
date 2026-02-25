@@ -1,6 +1,11 @@
 # The Docker image that will be used to build your app
-image: busybox:latest
-create-pages:
+image: html
+
+pages:
+  script:
+    - echo 'Nothing to do...'
+  # The folder that contains the files to be exposed at the Page URL
+  artifacts:
   pages:
     # The folder that contains the files to be exposed at the Page URL
     publish: ./
